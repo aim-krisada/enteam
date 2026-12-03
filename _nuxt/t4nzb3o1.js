@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{J as e,P as t,c as n}from"#entry";import{t as r}from"./0sJceU05.js";var i={};function a(n,i){return e(),t(r,{lang:`en`})}var o=n(i,[[`render`,a]]);export{o as default};

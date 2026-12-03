@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{N as e,q as t,s as n}from"#entry";import{t as r}from"./BXJGCbMr.js";var i={};function a(n,i){return t(),e(r,{lang:`th`})}var o=n(i,[[`render`,a]]);export{o as default};
