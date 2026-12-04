@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{P as e,Y as t,c as n}from"#entry";import{t as r}from"./D-AMAaeQ.js";var i={};function a(n,i){return t(),e(r,{lang:`en`})}var o=n(i,[[`render`,a]]);export{o as default};
