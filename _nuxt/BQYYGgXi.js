@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{F as e,X as t,c as n}from"#entry";import{t as r}from"./B_okem5h.js";var i={};function a(n,i){return t(),e(r,{lang:`th`})}var o=n(i,[[`render`,a]]);export{o as default};
